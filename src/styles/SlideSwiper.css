@@ -1,0 +1,21 @@
+/* .slide-swiper .slide-swiper-wrapper {
+    transition-timing-function: linear !important;
+} */
+.slide-swiper {
+    margin-block: 80px;
+}
+.slide-swiper .slide-swiper-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.slide-swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}

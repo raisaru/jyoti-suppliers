@@ -1,0 +1,49 @@
+.count-section {
+    background: linear-gradient(135deg, #001d3d 0%, #003566 100%);
+    color: #fff;
+    border-radius: 30px;
+    margin: 100px 20px;
+    padding: 60px 20px;
+}
+.count-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.count-number {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+    color: #fff;
+    text-align: center;
+}
+@media (max-width: 991px) {
+    .count-number {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .count-number {
+        text-align: center;
+        font-size: 2.2rem;
+    }
+}
+
+.count-section p {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.count-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
